@@ -41,3 +41,5 @@
   .chapter-context p{font-size:16px;line-height:2;text-indent:2em}
   .context-label{font-size:12px}
 }
+/* 已发布的公开报道：深色小印，与选做/照片等标签区分 */
+.pill.reported{font-size:10.5px;line-height:1.5;padding:2px 7px;border-radius:2px;background:#FBF6E9;color:#8a6a12;border:1px solid #E4D4A6;letter-spacing:.3px;white-space:nowrap;display:inline-block;align-self:center}
