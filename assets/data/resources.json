@@ -46,8 +46,8 @@
       "page": "download-wishes.html",
       "title": "同源寄语",
       "meta": "电子纪念册 · PDF",
-      "summary": "四校青年写给130岁交大的祝福与期许。",
-      "lead": "一纸寄语，四校同源。36页电子纪念册汇集校庆祝福、前言与手写寄语，让不同校园的心声在同一册中相遇。",
+      "summary": "四校青年写给 130 岁交大的祝福与期许。",
+      "lead": "一纸寄语，四校同源。36 页电子纪念册汇集校庆祝福、前言与手写寄语，让不同校园的心声在同一册中相遇。",
       "preview": "assets/img/downloads/wishes-cover.jpg",
       "previewAlt": "同源寄语预览",
       "caption": "同源寄语",
@@ -225,7 +225,7 @@
           "title": "校史知识竞答",
           "files": [
             {
-              "label": "校史竞答题 · 50题",
+              "label": "校史竞答题 · 50 题",
               "href": "assets/downloads/history-quiz.md",
               "name": "交通大学校史知识竞答_50题.md"
             },
