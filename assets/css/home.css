@@ -34,3 +34,30 @@
 .home-chapter-section,.page-home main>#articles{background:#fff;border:0}
 .page-home main>#articles{padding-top:42px}
 @media(max-width:760px){.page-home main>#articles{padding-top:30px}}
+
+/* ===== 首页开篇：双栏 · 金红题眼 ===== */
+.home-opening{padding:58px 0 38px}
+.home-intro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:52px;align-items:start;
+  max-width:1030px;margin:0 auto}
+.home-kicker{font-size:12px;letter-spacing:3px;color:#B08A3A;margin-bottom:16px;font-weight:600}
+.home-intro h2{font-size:40px;line-height:1.42;margin:0;color:#2f2724;letter-spacing:.5px;white-space:nowrap}
+.home-intro h2 em{font-style:normal;color:#8B0A1E}
+.home-intro-right{max-width:none}
+.home-intro p{font-size:17px;line-height:2;color:#2f2724;margin:0 0 10px}
+.home-intro .home-link{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;
+  color:#8B0A1E;text-decoration:none;border-bottom:1px solid rgba(139,10,30,.32);padding-bottom:3px}
+.home-intro .home-link:hover{color:#a3122b;border-bottom-color:#a3122b}
+@media(max-width:1100px){
+  .home-intro{grid-template-columns:1fr;gap:20px}
+  .home-intro h2{font-size:32px;white-space:normal}
+  .home-intro-right{max-width:none}
+  .home-intro p{font-size:16.5px;line-height:1.95}
+}
+@media(max-width:640px){
+  .home-opening{padding:32px 0 24px}
+  .home-kicker{font-size:11px;letter-spacing:2px;margin-bottom:12px}
+  .home-intro{gap:16px}
+  .home-intro h2{font-size:26px;line-height:1.45}
+  .home-intro p{font-size:15.5px;line-height:1.95}
+  .home-intro .home-link{margin-top:11px;font-size:13.5px}
+}
