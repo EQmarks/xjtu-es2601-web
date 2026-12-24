@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "peopleCount": 30,
+ "peopleCount": 29,
  "people": [
   {
    "id": "521e7f9aec",
@@ -371,22 +371,6 @@
      "placeholder": false
     }
    ]
-  },
-  {
-   "id": "8c95f3ae26",
-   "name": "查明俊",
-   "zip": "files/8c95f3ae26.zip",
-   "zipSize": 393,
-   "fileCount": 1,
-   "files": [
-    {
-     "name": "【缺交】请补交自评表与证明材料.txt",
-     "size": 205,
-     "placeholder": false
-    }
-   ],
-   "missing": true,
-   "missingText": "截至 2026-12-24，未收到查明俊同学的《2026年度钱学森书院学生团员评议细则》自评表及证明材料。\r\n请尽快补交（自评表 + 对应证明材料），交至团支部。"
   },
   {
    "id": "7befe30401",
