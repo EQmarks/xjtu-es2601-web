@@ -1,0 +1,996 @@
+{
+ "updated": "2026-12-24",
+ "peopleCount": 30,
+ "people": [
+  {
+   "id": "521e7f9aec",
+   "name": "刘德瑞",
+   "zip": "files/521e7f9aec.zip",
+   "zipSize": 3888942,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "刘德瑞-自评表.docx",
+     "size": 39263,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料.pdf",
+     "size": 4161831,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "bc12f9b1df",
+   "name": "刘纪康",
+   "zip": "files/bc12f9b1df.zip",
+   "zipSize": 1469813,
+   "fileCount": 6,
+   "files": [
+    {
+     "name": "刘纪康-自评表.docx",
+     "size": 52157,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/向人民学习 (2).png",
+     "size": 171267,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/向人民学习.png",
+     "size": 585895,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/奉献社会.jpg",
+     "size": 420226,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/社会服务.txt",
+     "size": 131,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/科技创新 (1).png",
+     "size": 344112,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "96ec831b33",
+   "name": "夏雨晨",
+   "zip": "files/96ec831b33.zip",
+   "zipSize": 2144637,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "夏雨晨-自评表.docx",
+     "size": 370012,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料-储能2601夏雨晨.docx",
+     "size": 1952782,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "a8e3ded338",
+   "name": "孟令剑",
+   "zip": "files/a8e3ded338.zip",
+   "zipSize": 5245332,
+   "fileCount": 10,
+   "files": [
+    {
+     "name": "孟令剑-自评表.docx",
+     "size": 39618,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/2026新生杯跳绳比赛集体活动证明.pdf",
+     "size": 1964657,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/2026～2027学年“钱学”团校学员名单.pdf",
+     "size": 151661,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/e16ae07fb844add76bceed1c8150901d.jpg",
+     "size": 196413,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/“踏寻红色薪火，镌刻志愿足迹”系列活动集体活动证明.pdf",
+     "size": 2299145,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/交大解说团西迁知识问答集体活动证明 (3).xlsx",
+     "size": 373635,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/微信图片_20261220220056_433_2.jpg",
+     "size": 196413,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/微信图片_20261220220758_434_2.jpg",
+     "size": 377371,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/微信图片_20261220221130_436_2.jpg",
+     "size": 981499,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/集体活动名单-2026大学生职业规划大赛有效参赛-团委实践发展中心.xlsx",
+     "size": 30534,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "0bd2dd793a",
+   "name": "张宸粼",
+   "zip": "files/0bd2dd793a.zip",
+   "zipSize": 2735636,
+   "fileCount": 7,
+   "files": [
+    {
+     "name": "张宸粼-自评表.docx",
+     "size": 41933,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/2026“捕秋计划”集体活动证明-v2.xlsx",
+     "size": 113980,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/“踏寻红色薪火，镌刻志愿足迹”系列活动集体活动证明 (1).pdf",
+     "size": 1561527,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/参与名单.xlsx",
+     "size": 11394,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/国庆星计划集体活动名单.xlsx",
+     "size": 39020,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/获奖名单.xlsx",
+     "size": 11545,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/西迁精神主题在线知识竞答集体活动证明(1).pdf",
+     "size": 1215547,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "e814a0d897",
+   "name": "张弛",
+   "zip": "files/e814a0d897.zip",
+   "zipSize": 1142843,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "张弛-自评表.docx",
+     "size": 420171,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/活动证明材料_合并版.pdf",
+     "size": 822433,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "e4bb349c67",
+   "name": "徐正炀",
+   "zip": "files/e4bb349c67.zip",
+   "zipSize": 5787448,
+   "fileCount": 11,
+   "files": [
+    {
+     "name": "徐正炀-自评表.docx",
+     "size": 41952,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料合集/3299ff99abe02029eeaa9542f20da19e.mp4",
+     "size": 2410248,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料合集/储光·演职人员与视频剪辑分工（按报名表）.xlsx",
+     "size": 15830,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料合集/徐正炀 2263712758 蒙古征服中亚后的破坏与融合.pdf",
+     "size": 1655751,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料合集/微信图片_20261219171150_550_2.jpg",
+     "size": 86100,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料合集/微信图片_20261219171655_552_2.jpg",
+     "size": 96550,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料合集/微信图片_20261219172201_554_2.jpg",
+     "size": 59610,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料合集/微信图片_20261219172246_555_2.jpg",
+     "size": 198840,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料合集/微信图片_20261219173417_561_2.jpg",
+     "size": 285197,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料合集/最佳团日后勤组对应人员名单.xlsx",
+     "size": 7264,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料合集/相关活动证明（2）.doc",
+     "size": 1405078,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "b5a258c76c",
+   "name": "曲宇卿",
+   "zip": "files/b5a258c76c.zip",
+   "zipSize": 7343415,
+   "fileCount": 9,
+   "files": [
+    {
+     "name": "曲宇卿-自评表.docx",
+     "size": 39309,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/争优创先1.jpg",
+     "size": 536333,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/争优创先2.jpg",
+     "size": 512686,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/向人民学习.jpg",
+     "size": 4175637,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/向人民学习（2）.jpg",
+     "size": 395714,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/奉献社会.jpg",
+     "size": 1152003,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/社会服务.jpg",
+     "size": 177839,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/集体主义.jpg",
+     "size": 534685,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/集体活动名单-2026大学生职业规划大赛有效参赛-团委实践发展中心.xlsx",
+     "size": 30534,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "93a24e8c08",
+   "name": "李泽一",
+   "zip": "files/93a24e8c08.zip",
+   "zipSize": 3937088,
+   "fileCount": 5,
+   "files": [
+    {
+     "name": "李泽一-自评表.docx",
+     "size": 39986,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/李泽一自评材料/参加星航新干证明材料.jpg",
+     "size": 1219429,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/李泽一自评材料/提案表-关于解决钱学森书院宿舍楼垂直步梯踏面过窄、无扶手安全隐患的提案(1).docx",
+     "size": 1859060,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/李泽一自评材料/提案调查报告-关于解决钱学森书院宿舍楼垂直步梯踏面过窄、无扶手安全隐患的提案(1).docx",
+     "size": 767889,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/李泽一自评材料/校园大使报名.png",
+     "size": 327341,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "4ca440d7c0",
+   "name": "杨诺",
+   "zip": "files/4ca440d7c0.zip",
+   "zipSize": 953476,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "杨诺-自评表.docx",
+     "size": 32271,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/新建 DOCX 文档 (2).docx",
+     "size": 1118993,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "8c95f3ae26",
+   "name": "查明俊",
+   "zip": "files/8c95f3ae26.zip",
+   "zipSize": 393,
+   "fileCount": 1,
+   "files": [
+    {
+     "name": "【缺交】请补交自评表与证明材料.txt",
+     "size": 205,
+     "placeholder": false
+    }
+   ],
+   "missing": true,
+   "missingText": "截至 2026-12-24，未收到查明俊同学的《2026年度钱学森书院学生团员评议细则》自评表及证明材料。\r\n请尽快补交（自评表 + 对应证明材料），交至团支部。"
+  },
+  {
+   "id": "7befe30401",
+   "name": "武泽凯",
+   "zip": "files/7befe30401.zip",
+   "zipSize": 2427810,
+   "fileCount": 5,
+   "files": [
+    {
+     "name": "武泽凯-自评表.docx",
+     "size": 39088,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/35dcfa4244f851e81c0dd2b0c3603bd4.jpg",
+     "size": 649479,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/3faf9427e3491dc5fc5566cf519b1d8f.jpg",
+     "size": 514228,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/76f4bc228635c81e0fa42f0e3e57c583.jpg",
+     "size": 439937,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/be6b2030307e3815b446f44c62ab98be.jpg",
+     "size": 1054701,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "25c9aeba64",
+   "name": "潘之琦",
+   "zip": "files/25c9aeba64.zip",
+   "zipSize": 1380621,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "潘之琦-自评表.docx",
+     "size": 39549,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料(1).pdf",
+     "size": 1377426,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "4a9e62c06b",
+   "name": "王一然",
+   "zip": "files/4a9e62c06b.zip",
+   "zipSize": 1110672,
+   "fileCount": 3,
+   "files": [
+    {
+     "name": "王一然-自评表.docx",
+     "size": 39085,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/79d353f302225a199326eccbd40938d1.jpg",
+     "size": 273240,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料 （王一然）(1).docx",
+     "size": 982254,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "ae60fa3040",
+   "name": "王乾翔",
+   "zip": "files/ae60fa3040.zip",
+   "zipSize": 662717,
+   "fileCount": 4,
+   "files": [
+    {
+     "name": "王乾翔-自评表.docx",
+     "size": 31134,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/731e79712671d1643e46bd452ed17d5e.jpg",
+     "size": 260349,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/aaff948d0edf07dc288872ef732cc090.jpg",
+     "size": 265745,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/b6f24c7ef08280cc4c39d5ae69c238bd.jpg",
+     "size": 290261,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "c914b12188",
+   "name": "王宫垚",
+   "zip": "files/c914b12188.zip",
+   "zipSize": 3253921,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "王宫垚-自评表.docx",
+     "size": 113339,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料.doc",
+     "size": 3288064,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "dfb74f7b52",
+   "name": "王禹宸",
+   "zip": "files/dfb74f7b52.zip",
+   "zipSize": 811853,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "王禹宸-自评表.docx",
+     "size": 39276,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/新建 DOCX 文档.docx",
+     "size": 933451,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "b1f4944f5f",
+   "name": "秦赵琦",
+   "zip": "files/b1f4944f5f.zip",
+   "zipSize": 978477,
+   "fileCount": 6,
+   "files": [
+    {
+     "name": "秦赵琦-自评表.docx",
+     "size": 33325,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/钱学森书院团员评议材料包-秦赵琦/材料清单.txt",
+     "size": 1842,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/钱学森书院团员评议材料包-秦赵琦/证明材料/01-优秀学员荣誉证书.jpg",
+     "size": 391602,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/钱学森书院团员评议材料包-秦赵琦/证明材料/02-观看红色电影记录.jpg",
+     "size": 124284,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/钱学森书院团员评议材料包-秦赵琦/证明材料/03-长征精神主题演讲现场.jpg",
+     "size": 235230,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/钱学森书院团员评议材料包-秦赵琦/证明材料/04-长征精神主题演讲特写.jpg",
+     "size": 202880,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "02b8de853a",
+   "name": "胡佳乐",
+   "zip": "files/02b8de853a.zip",
+   "zipSize": 247984,
+   "fileCount": 4,
+   "files": [
+    {
+     "name": "胡佳乐-自评表.docx",
+     "size": 41975,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/团员/争先创优/2026～2027学年“钱学”团校学员名单.pdf",
+     "size": 151661,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/团员/奉献社会/志愿时长.pdf",
+     "size": 76421,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/团员/集体主义/储光·演职人员与视频剪辑分工（最佳团日）.xlsx",
+     "size": 15830,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "042aaa4488",
+   "name": "董儒汉",
+   "zip": "files/042aaa4488.zip",
+   "zipSize": 12651290,
+   "fileCount": 17,
+   "files": [
+    {
+     "name": "董儒汉-自评表.docx",
+     "size": 37751,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/01_志愿者服务证明（2026.7.21-7.30 第十七届中学生领导力展示会）.docx",
+     "size": 148254,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/02_学习强国报道申报表（踏访富平寻根）.docx",
+     "size": 320533,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/03_主题团日纪要_二十届五中全会（11.13）.docx",
+     "size": 58635,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/04_主题团日纪要_七一讲话（11.11）.docx",
+     "size": 439949,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/05_主题团日纪要_就业观（11.1）.docx",
+     "size": 160993,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/06_主题团日纪要_国家安全（11.17）.docx",
+     "size": 92362,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/07_11月组织生活会纪要（团支委）.docx",
+     "size": 58771,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/08_最佳团日总结材料（校赛版）.pdf",
+     "size": 10563862,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/09_最佳团日决赛剧本《储光》v13.docx",
+     "size": 44424,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/10_志愿服务策划案（劳动包干+文明餐桌）.docx",
+     "size": 27888,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/11_星航新干推荐表（联系人：董儒汉 15737707890）.xlsx",
+     "size": 11241,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/12_团日成果网站截图（xjtu-es2601.com）.png",
+     "size": 1157062,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/13_学号与姓名信息（2025年度互评表，含学号2244115960）.xlsx",
+     "size": 19381,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/14 XJUPT初赛评审结果.xlsx",
+     "size": 17614,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/15 学代会文件总清单.xlsx",
+     "size": 21660,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/16 2026星航新干培训班分班.xlsx",
+     "size": 14614,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "52274bdc67",
+   "name": "蔡曙嵘",
+   "zip": "files/52274bdc67.zip",
+   "zipSize": 705462,
+   "fileCount": 5,
+   "files": [
+    {
+     "name": "蔡曙嵘-自评表.docx",
+     "size": 407564,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/9feaaad5385c488ada72e5e123906283.jpg",
+     "size": 210844,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/ceef090a05a86fd000ec410f3ed7c22b.jpg",
+     "size": 75516,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/d285546016f0d0467f22548334cf665b.jpg",
+     "size": 77967,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料/tf-8''星航计划巡航登记.pdf",
+     "size": 82952,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "f05e47a79c",
+   "name": "詹天雨",
+   "zip": "files/f05e47a79c.zip",
+   "zipSize": 1018166,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "詹天雨-自评表.docx",
+     "size": 42083,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/相关材料证明 储能2601詹天雨.docx",
+     "size": 1183843,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "5c0d605f5e",
+   "name": "谭昊泽",
+   "zip": "files/5c0d605f5e.zip",
+   "zipSize": 43881,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "证明材料/储光·演职人员与视频剪辑分工（按报名表）.xlsx",
+     "size": 15830,
+     "placeholder": false
+    },
+    {
+     "name": "谭昊泽-自评表.docx",
+     "size": 32249,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "a878b8b0aa",
+   "name": "赵师玖",
+   "zip": "files/a878b8b0aa.zip",
+   "zipSize": 1560666,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "证明材料/证明材料.docx",
+     "size": 1530041,
+     "placeholder": false
+    },
+    {
+     "name": "赵师玖-自评表.docx",
+     "size": 41929,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "efb37e9a3b",
+   "name": "赵志蕊",
+   "zip": "files/efb37e9a3b.zip",
+   "zipSize": 654050,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "证明材料/团员评议相关文件.docx",
+     "size": 637101,
+     "placeholder": false
+    },
+    {
+     "name": "赵志蕊-自评表.docx",
+     "size": 42256,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "3a7acb0aed",
+   "name": "郑许铭",
+   "zip": "files/3a7acb0aed.zip",
+   "zipSize": 1118152,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "证明材料/558dfc45b678303601fa9d6567daf2d9.jpg",
+     "size": 1128293,
+     "placeholder": false
+    },
+    {
+     "name": "郑许铭-自评表.docx",
+     "size": 41859,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "c4821a4b1b",
+   "name": "郭一航",
+   "zip": "files/c4821a4b1b.zip",
+   "zipSize": 2238380,
+   "fileCount": 10,
+   "files": [
+    {
+     "name": "证明材料/20261220团员评议/争先创优/最佳团日参与情况.png",
+     "size": 158784,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/20261220团员评议/向人民学习/社会实践.png",
+     "size": 206266,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/20261220团员评议/奉献社会/体操比赛志愿工时.png",
+     "size": 345158,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/20261220团员评议/奉献社会/钱学森日志愿工时.png",
+     "size": 210327,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/20261220团员评议/奉献社会/钱学森日志愿活动.jpeg",
+     "size": 279469,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/20261220团员评议/社会服务/实践发展中心任职.jpeg",
+     "size": 178240,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/20261220团员评议/科技创新/仪器赛参赛结果.png",
+     "size": 73421,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/20261220团员评议/科技创新/仪器赛参赛视频/内容简介.docx",
+     "size": 10672,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/20261220团员评议/科技创新/仪器赛参赛视频/终版！-封面.jpg",
+     "size": 452088,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/20261220团员评议/科技创新/仪器赛参赛视频/终版！.mp4",
+     "size": 206159974,
+     "placeholder": true,
+     "note": "文件较大（196.6 MB），暂不在线提供，请联系班委或本人获取。"
+    },
+    {
+     "name": "郭一航-自评表.docx",
+     "size": 407816,
+     "placeholder": false
+    }
+   ],
+   "placeholders": [
+    {
+     "name": "证明材料/20261220团员评议/科技创新/仪器赛参赛视频/终版！.mp4",
+     "size": 206159974,
+     "note": "文件较大（196.6 MB），暂不在线提供，请联系班委或本人获取。"
+    }
+   ]
+  },
+  {
+   "id": "dfab9ed989",
+   "name": "陈洋",
+   "zip": "files/dfab9ed989.zip",
+   "zipSize": 3388115,
+   "fileCount": 4,
+   "files": [
+    {
+     "name": "证明材料/材料.docx",
+     "size": 2521005,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/职业规划统计储能2601.xlsx",
+     "size": 12177,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/证明材料(1).docx",
+     "size": 1152672,
+     "placeholder": false
+    },
+    {
+     "name": "陈洋-自评表.docx",
+     "size": 37844,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "792c7d4dd5",
+   "name": "马伊霖",
+   "zip": "files/792c7d4dd5.zip",
+   "zipSize": 10333081,
+   "fileCount": 8,
+   "files": [
+    {
+     "name": "证明材料/材料/争先创优/入选院级及以上“青马工程”或骨干培养项目-崇实书院青马团校学员名单（本人姓名用红笔圈出）.jpg",
+     "size": 423722,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/材料/争先创优/在院级及以上活动中发挥积极作用-学生代表证明（本人姓名用红笔圈出）.jpg",
+     "size": 2373146,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/材料/争先创优/在院级及以上活动中发挥积极作用-监票人证明（本人姓名用红笔圈出）.jpg",
+     "size": 3232514,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/材料/奉献社会/积极参与志愿服务，成为注册志愿者，本年度志愿服务工时达到规定要求或积极投身社区公益服务-国庆节优秀志愿者证书.jpg",
+     "size": 119547,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/材料/社会服务/担任院级及以上代表大会代表，认真履行代表职责-学生代表证明（本人姓名用红笔圈出）.jpg",
+     "size": 2373146,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/材料/社会服务/积极参与校园治理，发现问题并提出有效解决方案-关于解决宿舍书桌上方金属框架碰头安全隐患的提案.jpg",
+     "size": 1740839,
+     "placeholder": false
+    },
+    {
+     "name": "证明材料/材料/社会服务/积极参与校园治理，发现问题并提出有效解决方案-关于解决钱学森书院宿舍楼垂直步梯踏面过窄、无扶手安全隐患的提案.jpg",
+     "size": 229126,
+     "placeholder": false
+    },
+    {
+     "name": "马伊霖-自评表.docx",
+     "size": 42027,
+     "placeholder": false
+    }
+   ]
+  },
+  {
+   "id": "72decfd9db",
+   "name": "黄蔚然",
+   "zip": "files/72decfd9db.zip",
+   "zipSize": 1123238,
+   "fileCount": 2,
+   "files": [
+    {
+     "name": "证明材料/证明材料.pdf",
+     "size": 1355559,
+     "placeholder": false
+    },
+    {
+     "name": "黄蔚然-自评表.docx",
+     "size": 39160,
+     "placeholder": false
+    }
+   ]
+  }
+ ]
+}
